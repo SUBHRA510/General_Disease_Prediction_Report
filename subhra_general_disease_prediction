@@ -1,4 +1,17 @@
-General Disease Prediction Report
+General Disease Prediction App Report
+
+Subhra Chowdhury
+16/10/2025
+
+Abstract
+
+This project explores the development of a machine learning-based General Disease Prediction app aimed at enhancing early detection and prevention of diseases.
+The primary goal is to leverage advanced algorithms to analyze user-inputted health data, medical history, and lifestyle factors to predict the likelihood of
+various diseases. By utilizing techniques such as classification and predictive modeling, the app identifies potential health risks and provides personalized
+recommendations for prevention and management. The project focuses on creating a user-friendly interface, ensuring data privacy and security,
+and developing a scalable system for real-world deployment. Additionally, the project examines the potential for integrating the app into existing 
+healthcare ecosystems to support proactive health management.
+
 
 1. Problem Statement:
 The problem statement is to develop a general disease prediction system that can accurately predict diseases based on symptoms, medical history, and other relevant factors.
